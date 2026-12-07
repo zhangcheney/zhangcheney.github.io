@@ -161,12 +161,11 @@ ul.news .date { color: var(--muted); font-weight: 600; font-size: 14.5px; white-
 
 /* ---------- Research toggles (Summary / Abstract / Story behind) ---------- */
 .btns button {
-  font: inherit; font-size: 13px; padding: 2px 10px; border: 1px solid var(--accent); border-radius: 4px;
-  background: var(--bg); color: var(--accent); cursor: pointer;
+  font: inherit; font-size: 13px; padding: 2px 10px; border: 1px solid var(--line); border-radius: 4px;
+  background: var(--bg); color: var(--text); cursor: pointer;
 }
-.btns button::after { content: " ▾"; font-size: 11px; }
-.btns button:hover, .btns button.on { background: var(--accent); color: #fff; }
-.btns button.on::after { content: " ▴"; }
+.btns button:hover { border-color: var(--accent); color: var(--accent); }
+.btns button.on { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
 .panel {
   display: none; margin-top: 10px; padding: 12px 14px; font-size: 14.5px; line-height: 1.6;
   background: var(--bg-alt); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0;
@@ -185,5 +184,5 @@ ul.news .date { color: var(--muted); font-weight: 600; font-size: 14.5px; white-
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
 .chips span { font-size: 13.5px; padding: 3px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
 section.block > .lead.keywords { color: var(--text); font-weight: 500; margin-bottom: 4px; }
-.btns .soon { font-size: 13px; padding: 2px 10px; border: 1px dashed var(--line); border-radius: 4px; color: #9aa5ae; cursor: default; }
+.btns .soon { font-size: 13px; padding: 2px 10px; border: 1px solid var(--line); border-radius: 4px; color: var(--text); cursor: default; }
 @media (max-width: 760px) { .about .side { width: auto; } }
