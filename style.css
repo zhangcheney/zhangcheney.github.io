@@ -203,3 +203,6 @@ section.block > .lead.keywords { color: var(--text); font-weight: 500; font-size
 /* Gallery row whose first photo is square: column widths 3:4:4 make all three photos the same height */
 .gallery.sq-first { grid-template-columns: 3fr 4fr 4fr; }
 @media (max-width: 760px) { .gallery.sq-first { grid-template-columns: repeat(2, 1fr); } }
+
+/* Thumbnail frame for 3:2 clips (default frame is 16:10) */
+.thumb.r32 { aspect-ratio: 3 / 2; }
