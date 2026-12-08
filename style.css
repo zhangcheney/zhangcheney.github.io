@@ -193,5 +193,9 @@ section.block > .lead.keywords { color: var(--text); font-weight: 500; font-size
 .btns .switch button + button { border-left: 1px solid var(--line); }
 .btns .switch button.on { background: var(--accent); color: #fff; }
 
-/* Gallery photo shown whole (not cropped) */
-.gallery img.whole { object-fit: contain; background: var(--bg-alt); }
+/* Square gallery photo; shifted up so the top 1/12 of a 3:4 image is hidden */
+.gallery img.square { aspect-ratio: 1 / 1; object-position: 50% 33.33%; }
+
+/* Thumbnail image shown whole: height fits the frame, margins on the sides */
+.thumb.fit { background: #fff; }
+.thumb.fit img { object-fit: contain; }
