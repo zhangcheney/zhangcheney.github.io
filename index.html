@@ -93,8 +93,7 @@
        Once the page exists:           <a href="URL" target="_blank" rel="noopener">Explore more ↗</a> -->
 <section class="block" id="research">
   <h2>Research</h2>
-  <p class="lead keywords">Experimental fluid mechanics / Bio-inspired robotics / Flapping-wings / Artificial muscles</p>
-  <p class="hint"><b>C. Zhang</b> marks me; * marks equal contribution.</p>
+  <p class="lead keywords">Experimental fluid mechanics / Bio-inspired micro-robots / Flapping-wings / Artificial muscles</p>
 
   <!-- ---------- J1: Ground effect ---------- -->
   <div class="item" id="grdeff">
@@ -147,7 +146,7 @@
         <button data-panel="summary">Summary</button>
         <button data-panel="abstract">Abstract</button>
       </div>
-      <div class="panel" data-panel="summary">A centimeter-scale, manta ray-inspired robotic fish driven by rolled dielectric elastomer actuators achieves closed-loop swimming and turning control with a fuzzy PID controller built on experimentally identified actuator models.</div>
+      <div class="panel" data-panel="summary">Centimeter-scale swimmer driven by dielectric elastomer actuators achieves closed-loop locomotion with a fuzzy PID controller.</div>
       <div class="panel" data-panel="abstract">Traditional rigid underwater vehicles are often bulky and exhibit poor maneuverability, which limits their deployment in complex marine environments. In contrast, bio-inspired soft robotic fish are capable of mimicking efficient aquatic propulsion, while maintaining a compact structure and enhancing interaction safety. They demonstrate significant potential for marine sensing and exploration. Despite these advantages, reliable underwater locomotion control for dielectric elastomer actuators (DEAs) driven systems remains highly challenging because of large nonlinear deformations, time-varying parameters, and strong hydrodynamic damping. As a result, most existing prototypes still operate primarily in open loop. In this study, we develop a centimeter-scale manta ray-inspired robotic fish actuated by underwater-compatible rolled-type DEAs. Systematic underwater experiments are conducted, including speed regulation and turning performance tests. To attain stable and reliable underwater control, an experimentally calibrated voltage-curvature relationship for the rolled-type DEAs is established, and an underwater input-output model for reciprocating actuation is identified. These two factors jointly facilitate the implementation of a fuzzy proportional-integral-derivative (PID) closed-loop controller. Compared with open-loop operation, the closed-loop system improves disturbance rejection and dynamic response, resulting in more consistent swimming performance and maneuvering control. These results offer a practical approach for integrating the fabrication of DEAs, underwater integration, and closed-loop control, and contribute to the advancement of highly maneuverable centimeter-scale soft underwater robots.</div>
     </div>
   </div>
@@ -161,9 +160,9 @@
       <div class="venue"><span class="tag grey">In preparation</span>Journal Article, 2026</div>
       <div class="btns">
         <button data-panel="intro">Introduction</button>
-        <a href="https://docs.pterasoftware.com/en/latest/README.html" target="_blank" rel="noopener">Explore software ↗</a>
+        <a href="https://docs.pterasoftware.com/en/latest/README.html" target="_blank" rel="noopener">Related software ↗</a>
       </div>
-      <div class="panel" data-panel="intro"><span class="todo">Introduction to be added.</span></div>
+      <div class="panel" data-panel="intro">Flapping-wing microrobots are hard to simulate due to their unsteady aerodynamics and coupled fast body motion. High-fidelity CFD can be accurate but far too slow, while fast simplified models rely on empirically fit coefficients. We extend Ptera Software, an open-source unsteady vortex lattice method (UVLM) solver, and couple it with the MuJoCo multi-body dynamics engine as a middle ground. Validated against an insect-scale robot that flies along the water surface, the framework simulates full-body motion in seconds per flapping cycle without experimentally tuned aerodynamic coefficients.</div>
     </div>
   </div>
 
@@ -183,27 +182,27 @@
         <a href="assets/videos/deabending.mp4" target="_blank">Video</a>
         <span class="soon" title="Coming soon">Explore more ↗</span>
       </div>
-      <div class="panel" data-panel="summary">A manta-like soft aquatic robot flaps its fins with bending rolled dielectric elastomer actuators to swim (1.25 BL/s), skate on the water surface (1.36 BL/s), and ascend vertically (0.82 BL/s).</div>
+      <div class="panel" data-panel="summary">Soft aquatic robot flaps fins to swim and skate on the water surface with bending rolled-dielectric elastomer actuators.</div>
       <div class="panel" data-panel="abstract">All-around, real-time navigation and sensing across the water environments by miniature soft robotics are promising, for their merits of small size, high agility and good compliance to the unstructured surroundings. In this paper, we propose and demonstrate a mantas-like soft aquatic robot which propels itself by flapping-fins using rolled dielectric elastomer actuators (DEAs) with bending motions. This robot exhibits fast-moving capabilities of swimming at 57 mm/s or 1.25 body length per second (BL/s), skating on water surface at 64 mm/s (1.36 BL/s) and vertical ascending at 38 mm/s (0.82 BL/s) at 1300 V, 17 Hz of the power supply. These results show the feasibility of adopting rolled DEAs for mesoscale aquatic robots with high motion performance in various water-related scenarios.</div>
       <div class="panel" data-panel="story">Actuators are critical to robot performance. I explored the bending mode of rolled dielectric elastomer actuators (rolled-DEAs), a promising artificial muscle for robotic insects. This novel mode greatly decreases the resonance while amplifying the stroke of rolled-DEAs, both of which make it suitable for bio-inspired swimming robots with flapping fins.</div>
     </div>
   </div>
 </section>
 
-<!-- ======================= PROJECTS ======================= -->
+<!-- ======================= PROJECTS =======================
+     View switch: <span class="switch"> with one <button data-src="assets/thumbs/NAME.mp4"> per view.
+     Clicking a side swaps the thumbnail video of that item. Mark the default view with class="on". -->
 <section class="block" id="projects">
   <h2>Projects</h2>
-  <p class="lead">I treat microrobotic flight as a multidisciplinary problem, covering wing kinematics, fluid dynamics, and control alongside the robot structure. Accordingly, I’ve built a set of small projects that each target one link in that chain, helping turn biological inspiration into robotic embodiment.</p>
+  <p class="lead">Micro-robotics and insect-scale flight are inherently multidisciplinary, spanning wing kinematics, fluid dynamics, and mechanical design. During graduate studies I developed a series of small projects that each tackle one piece of this puzzle, from flow measurement and simulation to magnetic test rigs, helping investigate physical principles and turn biological inspiration into robotic embodiment.</p>
 
   <div class="item">
-    <div class="thumb"><video data-autoplay muted loop playsinline preload="none" src="assets/thumbs/flapping.mp4"></video></div>
+    <div class="thumb placeholder">Thumbnail needed</div>
     <div>
-      <div class="title">Wingbeat model and visualization</div>
-      <div class="desc">A fully parametrized Mathematica model of RoboBee wing kinematics (stroke, pitch, and optionally deviation) with a clean visualization, serving as a reusable tool for different flapping patterns. Default parameters are from <a href="https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/experimental-and-computational-studies-of-the-aerodynamic-performance-of-a-flapping-and-passively-rotating-insect-wing/CB42CECF017E2F4E346610D015105C24" target="_blank" rel="noopener">this paper</a>.</div>
-      <div class="btns">
-        <a href="assets/videos/flapping_pers.mp4" target="_blank">Perspective view</a>
-        <a href="assets/videos/flapping_side.mp4" target="_blank">Side view</a>
-      </div>
+      <div class="title">DIY: Particle Image Velocimetry (PIV) setup for insect-scale flapping</div>
+      <div class="desc">Want to build a 2D PIV and wind-tunnel setup on a $500 budget? Here is an example! I designed a PIV system (with a continuous-wave laser) and a low-speed wind tunnel for studying the flow field around an insect-sized wing.</div>
+      <div class="btns"><button data-panel="story">Story behind</button></div>
+      <div class="panel" data-panel="story"><span class="todo">Story to be added.</span></div>
     </div>
   </div>
 
@@ -211,23 +210,21 @@
     <div class="thumb"><img src="assets/thumbs/fem.jpg" alt="Streamline plot from the FEM solver" loading="lazy"></div>
     <div>
       <div class="title">2D FEM fluid solver</div>
-      <div class="desc">For the advanced course <a href="https://classes.cornell.edu/browse/roster/SP25/class/MAE/7400" target="_blank" rel="noopener">FEM for FSI</a>, I implemented a 2D fluid solver based on FEM (CG) with SUPG stabilization, validated with the classic lid-driven cavity flow benchmark against <a href="https://www.comsol.com/blogs/how-to-solve-a-classic-cfd-benchmark-the-lid-driven-cavity-problem" target="_blank" rel="noopener">commercial software</a>.</div>
+      <div class="desc">During the advanced course <a href="https://classes.cornell.edu/browse/roster/SP25/class/MAE/7400" target="_blank" rel="noopener">FEM for FSI</a>, I implemented a 2D fluid solver based on FEM (Continuous Galerkin) with SUPG stabilization, validated with the classic lid-driven cavity flow benchmark against <a href="https://www.comsol.com/blogs/how-to-solve-a-classic-cfd-benchmark-the-lid-driven-cavity-problem" target="_blank" rel="noopener">commercial software</a>.</div>
       <div class="btns">
         <a href="https://drive.google.com/file/d/1T3ROrEMV17ggU3LQGmM0HnvvRIqj0yOr/view?usp=drive_link" target="_blank" rel="noopener">Report</a>
-        <a href="assets/images/comsolplot.png" target="_blank">Benchmark plot</a>
       </div>
     </div>
   </div>
 
   <div class="item">
-    <div class="thumb"><video data-autoplay muted loop playsinline preload="none" src="assets/thumbs/fruitfly.mp4"></video></div>
+    <div class="thumb"><video data-autoplay muted loop playsinline preload="none" src="assets/thumbs/fruitfly_top.mp4"></video></div>
     <div>
-      <div class="title">Play Magnets! (1) One-DoF magnetic setup for fruit fly steering study</div>
-      <div class="desc">An optimized magnetic setup that "tethers" the fly onto a pin, permitting only 1-DoF yaw steering. This decouples yaw from the fly's complex flight maneuvers, making it possible to investigate the turning mechanism.</div>
+      <div class="title">Play Magnets! – magnetic setup for fruit fly steering study</div>
+      <div class="desc">An optimized magnetic setup that permits 1-DoF yaw steering of the fly (which is tethered to a pin). This decouples yaw motion from complex flight maneuvers, helping to investigate the biological mechanism of turning flight.</div>
       <div class="btns">
         <a href="https://docs.google.com/presentation/d/117qeWRGAtzfbmIk-A1J5eWGO9bPqnFEi/edit?usp=drive_link" target="_blank" rel="noopener">Report</a>
-        <a href="assets/videos/fruitfly_light.mp4" target="_blank">Light-induced steering</a>
-        <a href="assets/videos/fruitfly_finger.mp4" target="_blank">Finger-induced steering</a>
+        <span class="switch"><button class="on" data-src="assets/thumbs/fruitfly_top.mp4">Top view</button><button data-src="assets/thumbs/fruitfly_front.mp4">Front view</button></span>
       </div>
     </div>
   </div>
@@ -235,9 +232,24 @@
   <div class="item">
     <div class="thumb"><video data-autoplay muted loop playsinline preload="none" src="assets/thumbs/magrail.mp4"></video></div>
     <div>
-      <div class="title">Play Magnets! (2) Magnetic levitation rail for lab experiments</div>
-      <div class="desc">(Small invention, Spring 2025) Possibly the first non-electromagnetic, room-temperature magnetic levitation track that is deployable in principle. Compared to existing <a href="https://en.wikipedia.org/wiki/Diamagnetism" target="_blank" rel="noopener">diamagnetic</a> systems, it suppresses vertical oscillation and its modular design extends to arbitrary length. It is now used in our flapping-wing water tests, constraining the robot's lateral drift to ≤ 0.5 mm.</div>
-      <div class="btns"><a href="assets/videos/magrail.mp4" target="_blank">Full video</a></div>
+      <div class="title">Play Magnets! – diamagnetic levitation rail for lab experiments</div>
+      <div class="desc">Possibly the first non-electromagnetic, room-temperature magnetic levitation track that is deployable in principle. Compared to existing <a href="https://en.wikipedia.org/wiki/Diamagnetism" target="_blank" rel="noopener">diamagnetic</a> systems, it suppresses vertical oscillation, and its modular design can be extended to arbitrary length. It is now used in our flapping-wing micro-robot tests, constraining the robot's lateral drift on the water surface to ≤ 0.5 mm.</div>
+      <div class="btns">
+        <button data-panel="strengths">Unique strengths</button>
+        <a href="assets/videos/magrail.mp4" target="_blank">Full video</a>
+      </div>
+      <div class="panel" data-panel="strengths">Purely passive (no control needed), no physical contact, and greatly reduced resistance.</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="thumb"><video data-autoplay muted loop playsinline preload="none" src="assets/thumbs/flapping.mp4"></video></div>
+    <div>
+      <div class="title">Simplified wingbeat model</div>
+      <div class="desc">A fully parametrized model of RoboBee wing kinematics (stroke, pitch, and optionally deviation) in <i>Mathematica</i> with visualization. Default parameters are from <a href="https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/experimental-and-computational-studies-of-the-aerodynamic-performance-of-a-flapping-and-passively-rotating-insect-wing/CB42CECF017E2F4E346610D015105C24" target="_blank" rel="noopener">this paper</a>.</div>
+      <div class="btns">
+        <span class="switch"><button class="on" data-src="assets/thumbs/flapping.mp4">Perspective view</button><button data-src="assets/thumbs/flapping_side.mp4">Side view</button></span>
+      </div>
     </div>
   </div>
 </section>
@@ -267,7 +279,7 @@
 <!-- ======================= PERSONAL ======================= -->
 <section class="block" id="personal">
   <h2>Personal</h2>
-  <p class="lead">Outside the lab, I enjoy playing tennis, fossil hunting, and collecting exquisite designs and handicrafts. I’ve also spent over 10 years studying and playing percussion, technically a kind of high-precision real-time control task for humans (and for sure, a bit more than that). I've served as a percussionist and timpanist in the <a href="https://www.cuwinds.com/" target="_blank" rel="noopener">Cornell Wind Symphony</a>, after spending more than five years in the <a href="https://www.youtube.com/@tsinghuauniversitysymphoni7700" target="_blank" rel="noopener">Tsinghua University Symphonic Band</a>. Discover a few moments from my favorite performances!</p>
+  <p class="lead">Outside the lab, I enjoy playing tennis, fossil hunting, and collecting exquisite designs and handicrafts. I’ve also spent over 10 years studying and playing percussion, serving as a percussionist and timpanist in the <a href="https://www.cuwinds.com/" target="_blank" rel="noopener"><i>Cornell Wind Symphony</i></a>, after spending more than five years in the <a href="https://www.youtube.com/@tsinghuauniversitysymphoni7700" target="_blank" rel="noopener"><i>Tsinghua University Symphonic Band</i></a>. Discover a few moments from my favorite performances!</p>
 
   <div class="yt">
     <div>
@@ -280,13 +292,9 @@
     </div>
   </div>
 
-  <p class="label" style="margin-top:28px">Happy moments</p>
   <div class="gallery">
-    <figure><img src="assets/images/music/band8.jpg" alt="" loading="lazy"><figcaption>Percussion group, 2019</figcaption></figure>
-    <figure><img src="assets/images/music/band2.jpg" alt="" loading="lazy"><figcaption>New Year's Concert 2020</figcaption></figure>
-    <figure><img src="assets/images/music/band3.jpg" alt="" loading="lazy"><figcaption>New Year's Concert 2018</figcaption></figure>
-    <figure><img src="assets/images/music/band4.jpg" alt="" loading="lazy"><figcaption>With Prof. Timothy Saltzmann, Director of UW Concert Bands, Dec. 2017</figcaption></figure>
-    <figure><img src="assets/images/music/band5.jpg" alt="" loading="lazy"><figcaption>New Year's Concert 2018</figcaption></figure>
+    <figure><img class="whole" src="assets/images/music/band4.jpg" alt="" loading="lazy"><figcaption>With Prof. Timothy Saltzmann, Director of UW Concert Bands, Dec. 2017</figcaption></figure>
+    <figure><img src="assets/images/music/band1.jpg" alt="" loading="lazy"></figure>
     <figure><img src="assets/images/music/band7.jpg" alt="" loading="lazy"><figcaption>Percussion group, Concert 2021</figcaption></figure>
   </div>
 </section>
@@ -327,6 +335,14 @@
       const open = !btn.classList.contains('on');
       item.querySelectorAll('.btns button').forEach(b => b.classList.toggle('on', open && b === btn));
       item.querySelectorAll('.panel').forEach(p => p.classList.toggle('open', open && p.dataset.panel === name));
+    });
+  });
+  // View switches: swap the thumbnail video of the item.
+  document.querySelectorAll('.switch button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.parentElement.querySelectorAll('button').forEach(b => b.classList.toggle('on', b === btn));
+      const v = btn.closest('.item').querySelector('.thumb video');
+      v.src = btn.dataset.src; v.preload = 'auto'; v.load(); v.play().catch(() => {});
     });
   });
 </script>

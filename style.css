@@ -183,6 +183,15 @@ ul.news .date { color: var(--muted); font-weight: 600; font-size: 14.5px; white-
 /* ---------- Keyword chips and coming-soon tag ---------- */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
 .chips span { font-size: 13.5px; padding: 3px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
-section.block > .lead.keywords { color: var(--text); font-weight: 500; margin-bottom: 4px; }
+section.block > .lead.keywords { color: var(--text); font-weight: 500; font-size: 14.7px; margin-bottom: 14px; }
 .btns .soon { font-size: 13px; padding: 2px 10px; border: 1px solid var(--line); border-radius: 4px; color: var(--text); cursor: default; }
 @media (max-width: 760px) { .about .side { width: auto; } }
+
+/* ---------- View switch (two-sided toggle that swaps the thumbnail video) ---------- */
+.btns .switch { display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.btns .switch button { border: 0; border-radius: 0; }
+.btns .switch button + button { border-left: 1px solid var(--line); }
+.btns .switch button.on { background: var(--accent); color: #fff; }
+
+/* Gallery photo shown whole (not cropped) */
+.gallery img.whole { object-fit: contain; background: var(--bg-alt); }
